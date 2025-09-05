@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-04T09:54:07 IST" name="Suite" finished-at="2025-09-04T09:54:13 IST" duration-ms="6218">
+    <groups>
+    </groups>
+    <test started-at="2025-09-04T09:54:07 IST" name="Test" finished-at="2025-09-04T09:54:13 IST" duration-ms="6218">
+      <class name="packagename.AmazonProject.TestCase2_LoginToFacebookSearchFriend">
+        <test-method signature="withValidCredentails()[pri:0, instance:packagename.AmazonProject.TestCase2_LoginToFacebookSearchFriend@76508ed1]" started-at="2025-09-04T09:54:07 IST" name="withValidCredentails" finished-at="2025-09-04T09:54:10 IST" duration-ms="3128" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- withValidCredentails -->
+      </class> <!-- packagename.AmazonProject.TestCase2_LoginToFacebookSearchFriend -->
+      <class name="packagename.AmazonProject.TestCase1_LoginToFacebook">
+        <test-method signature="withValidCredentails()[pri:0, instance:packagename.AmazonProject.TestCase1_LoginToFacebook@72f926e6]" started-at="2025-09-04T09:54:10 IST" name="withValidCredentails" finished-at="2025-09-04T09:54:13 IST" duration-ms="3060" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- withValidCredentails -->
+      </class> <!-- packagename.AmazonProject.TestCase1_LoginToFacebook -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
